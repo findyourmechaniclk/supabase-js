@@ -2,6 +2,7 @@ name: Core packages tests
 # Reusable workflow - called by ci.yml (PRs) and publish.yml (master)
 
 on:
+  workflow_dispatch:
   workflow_call:
 
 permissions:
